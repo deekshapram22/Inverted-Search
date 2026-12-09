@@ -1,0 +1,7 @@
+afternoon 1 file2.txt 1 
+can 1 file2.txt 1 
+good 1 file2.txt 1 
+help 1 file2.txt 1 
+how 1 file2.txt 1 
+i 1 file2.txt 1 
+you 1 file2.txt 1 
